@@ -1,6 +1,6 @@
 Body 
 {
-    background-color: coral;
+    background-color: darkorange;
 }
 h1
 {
@@ -9,4 +9,9 @@ h1
 h2
 {
     background-color: lightblue;
+}
+ul
+{
+    padding: 1rem;
+    background-color: lightyellow;
 }
